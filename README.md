@@ -12,7 +12,7 @@ GRAIL-VN models branching visual-novel script generation as an iterative update 
 
 > 📄 **Paper**: *GRAIL-VN: A Graph-Grounded Runtime-Verifiable Agentic Framework for Reliable Branching Visual Novel Script Generation* — Chuanru Wei, Kaili Chen. In *Proceedings of AIIDE 2026* (to appear).
 
-![figure1](.\figures\figure1.png)
+![figure1](./figures/figure1.png)
 
 ---
 
