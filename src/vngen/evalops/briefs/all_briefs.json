@@ -1,0 +1,566 @@
+[
+  {
+    "id": "romance_s_1",
+    "category": "romance",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "At a quiet neighborhood café, barista Lily has watched regular customer Sam come in every morning for months — always alone, always ordering the same thing, always leaving quickly. One rainy afternoon Sam lingers, and Lily learns he is a visual artist who stopped creating after losing his partner two years ago. Over several closing-time conversations, Lily's small acts of kindness slowly chip away at Sam's withdrawal. Core conflict: Lily must decide whether to cross the professional boundary and genuinely reach out, risking rejection, or maintain comfortable distance. Characters: 2. Emotional arc: from professional routine to tentative human connection. State tracking: Sam's openness level (closed → guarded → open), Lily's decision to act. Branch point: whether Lily asks Sam to show her his art.",
+    "goals": [
+      "Lily's small acts of kindness are expressed through specific actions, not declarations",
+      "Sam's grief over his lost partner is revealed naturally through dialogue",
+      "The branch choice of asking to see Sam's art creates a meaningfully different emotional outcome",
+      "The story ends with Sam taking a concrete step toward creating again"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "romance_m_1",
+    "category": "romance",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "At a competitive culinary academy, sous-chef Ada is paired with talented but arrogant transfer student Rio for the capstone competition. Their rivalry softens when Ada discovers Rio is secretly selling food on the side to support a hospitalized sibling. Academy mentor Chef Lena watches both, torn between fairness and favoritism. Core conflict: Ada must choose whether to report Rio's unauthorized side business — which violates academy rules and risks his expulsion — or protect him and risk her own standing. Branch points: (1) whether Ada reports Rio's side business to the school; (2) whether Ada considers sabotaging a rival team to ensure Rio receives a financial scholarship. Characters: 3. Emotional arc: from friction to reluctant partnership to genuine respect. State tracking: Ada–Rio relationship stage, Ada's moral stance flags.",
+    "goals": [
+      "Ada and Rio's rivalry transitions into genuine respect through a specific shared hardship",
+      "Rio's motivation for the side business is revealed as a sympathetic character backstory",
+      "The reporting branch creates meaningfully different power dynamics between Ada and Rio",
+      "Chef Lena's conflicted mentorship role is conveyed through specific decisions, not just observation",
+      "The sabotage branch forces Ada into a moral dilemma with lasting narrative consequences"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "romance_c_1",
+    "category": "romance",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Independent bookstore owner Helena has run her shop for twelve years, but mounting debt is forcing closure. Three people offer different versions of a future: investor Victor (saves the store but imposes commercial changes and extracts a controlling interest), contractor Paz (relocates the store to a new district at lower cost but uproots Helena's community ties), and longtime employee Dani (proposes converting the store into a worker cooperative, requiring Helena to relinquish ownership). Long-time customer and confidant Margot quietly pushes Helena to examine what she actually wants, not just what she fears losing. Branch points: (1) whether Helena accepts Victor's money; (2) whether Helena confesses her feelings to Dani before learning about the cooperative proposal; (3) who Helena chooses to face the final closing deadline with. Multiple endings: bookstore saved commercially under Victor / bookstore reborn as cooperative / Helena closes it and begins a new chapter. Characters: 4. Emotional arc: from stubborn pride through grief to honest self-knowledge. State tracking: Helena's affection for Dani, Helena's decision flags for each suitor.",
+    "goals": [
+      "Each of the three potential futures is presented with concrete trade-offs, not just surface appeal",
+      "Margot's role as a confidant deepens Helena's self-awareness through specific conversations",
+      "The branch of accepting Victor's money shifts the power dynamics for all subsequent scenes",
+      "Helena's confession to Dani creates a distinct emotional arc independent of the business decision",
+      "The three endings reflect genuinely different life paths, not just cosmetically different outcomes"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "mystery_s_1",
+    "category": "mystery",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Retired postal worker Vera finds a sealed letter in the building mailroom addressed to her upstairs neighbor Hiro — postmarked thirty-two years ago but only just delivered due to a misdirection error. Hiro, now elderly and ill, refuses to open it and asks Vera to destroy it. When Hiro is hospitalized after a fall, Vera's curiosity wins and she investigates, finding that the letter concerns a young person who vanished from their building in 1991 — a case officially ruled a runaway. Characters: 2. Emotional arc: from nosy curiosity to sorrowful understanding. State tracking: investigation progress flags (evidence found, record checked), Vera's decision to open letter. Branch point: whether Vera reads the letter before or after confronting Hiro about the disappearance.",
+    "goals": [
+      "The sealed letter's contents are connected to a specific and verifiable past disappearance",
+      "Vera's investigation uses concrete physical evidence rather than speculation",
+      "Hiro's reluctance to open the letter is grounded in a specific guilt or grief",
+      "The branch choice about reading the letter first changes what Vera understands when she confronts Hiro"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "mystery_m_1",
+    "category": "mystery",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "On a cross-country night train, literature professor Dr. Asha discovers that the rare manuscript she is transporting — the only copy of an unpublished literary legend, insured for a significant sum — has vanished from her locked compartment. Her three fellow passengers are the only suspects: antique dealer Mr. Frost (whose briefcase Asha glimpsed during boarding), aspiring novelist Lena (whose notebook contains suspiciously detailed summaries of the manuscript's content), and a child named Clem traveling alone (whose seat faces the compartment door). Branch points: (1) whether Asha confronts Lena directly about the notebook summaries; (2) whether Asha conceals a key piece of physical evidence she found under her seat. Characters: 3 + 1 minor. Emotional arc: from polite tension to fractured trust. State tracking: each suspect's suspicion level, Asha's evidence collection flags.",
+    "goals": [
+      "The locked-compartment theft is established with specific physical constraints",
+      "Each suspect has an individually developed motive and opportunity",
+      "Asha's accidental discovery of evidence creates a genuine moral choice about transparency",
+      "The confrontation branch changes which suspect is implicated first and with what consequence",
+      "The manuscript's fate is resolved through deduction, not coincidence"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "mystery_c_1",
+    "category": "mystery",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Corporate whistleblower Jada receives anonymously leaked files proving her company's AI hiring system has systematically discriminated against applicants for three years — but the files also implicate her own recent promotion as a statistical anomaly the system produced. Legal intern Marcus wants full public exposure regardless of consequences. Union representative Dom wants a negotiated settlement that protects workers without destroying the company — and is himself secretly in debt to a company subsidiary. Executive Claire offers Jada a private deal: quiet reform in exchange for silence. Branch points: (1) whether Jada leaks the files before independently verifying their completeness; (2) whether Dom's financial conflict of interest is exposed during negotiations; (3) whether Jada testifies publicly or accepts the private settlement. Multiple endings: full public exposure with systemic reform / partial reform with key evidence suppressed / Jada's conscience wins but at significant personal cost. Characters: 4. Emotional arc: from self-protective instinct to hard moral clarity. State tracking: Jada's moral stance flags, Dom's secret exposure status, evidence integrity level.",
+    "goals": [
+      "The AI system's discrimination is established through specific, concrete evidence in the files",
+      "Jada's own complicity in benefiting from the biased system creates genuine internal conflict",
+      "Dom's hidden financial conflict is revealed through a specific interaction, not backstory exposition",
+      "The early-leak branch has measurable consequences for the reliability of the public record",
+      "The three endings reflect genuinely different ethical positions and not just different outcomes"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "horror_s_1",
+    "category": "horror",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Park ranger Dani responds alone to a distress beacon in an old-growth forest where hiker Jay went missing two days ago. Dani finds Jay physically unharmed but disoriented and speaking in fragmented sentences. Jay insists he was drawn to a structure deep in the woods that should not exist — a building with no roads leading to it. As they navigate back to the trailhead before dark, Jay's behavior becomes increasingly erratic: he stops at arbitrary points, backtracks, and twice tries to lead Dani deeper into the forest rather than out. State tracking: Jay's fear/rationality level (coherent → fragmented → unreachable), Dani's remaining daylight hours, supply count. Characters: 2. Emotional arc: from professional calm to survival instinct. Branch point: whether Dani follows Jay toward the structure to understand what happened or forces an immediate retreat.",
+    "goals": [
+      "Jay's erratic behavior is described through specific, observable actions that escalate gradually",
+      "The unnamed structure in the woods is described in enough detail to create genuine unease",
+      "Dani's diminishing daylight and supplies create concrete time pressure in the narrative",
+      "The branch choice creates meaningfully different levels of danger and understanding for Dani"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "horror_m_1",
+    "category": "horror",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Urban explorers Mae (photographer), Cris (documentary filmmaker), and Tom (cautious newcomer on his first exploration) enter a decommissioned psychiatric hospital for a planned overnight shoot. By midnight, the building's floor plan no longer matches the architectural records Cris downloaded before entry — exits appear where walls were marked, and a wing sealed on the plans is accessible and occupied with recently disturbed dust. Cris's footage shows figures the group never saw. Tom has stopped speaking and begun following Mae rather than responding to Cris. Branch points: (1) whether Mae splits the group to cover more of the building before the batteries die; (2) whether Cris deletes the ambiguous footage on the spot or keeps it as evidence. Characters: 3. Emotional arc: from thrill-seeking confidence to fractured trust. State tracking: group cohesion level, flashlight battery remaining, number of unexplained events logged.",
+    "goals": [
+      "The discrepancy between the floor plan and the actual building is established as a specific, verifiable detail",
+      "Tom's behavioral change is depicted through specific actions, not internal monologue",
+      "The footage discovery creates a concrete decision point with narrative consequences",
+      "The group-split branch leads to at least one character being isolated in a significantly different situation",
+      "At least one character's survival or mental state is left genuinely uncertain by the story's end"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "horror_c_1",
+    "category": "horror",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Four hikers attempt a remote trail closed a decade ago following an unexplained group disappearance: wilderness guide Rex, journalist Petra, her estranged brother Cal, and botanist Dr. Yun. Descending into a valley with no signal, they find journal pages from the previous group's final days — and Rex begins reciting passages before reading them. As conditions deteriorate and the journal's timeline starts matching their own, the group fractures over whether to trust Rex. Branch points: (1) whether Petra confronts Rex about his foreknowledge directly or gathers more evidence first; (2) whether Yun's discovery of an unknown, rapidly growing plant species redirects the group's urgency away from Rex; (3) whether Cal prioritizes self-preservation over staying with the group. Multiple endings: full extraction with Rex's secret intact / partial survival with the original disappearance explained / the truth costs a character their life. Characters: 4. Emotional arc: from adventure solidarity to betrayal to survival calculus. State tracking: each character's fear level, trust in Rex flag, physical supplies, hours until extraction window.",
+    "goals": [
+      "Rex's foreknowledge of the journal is demonstrated through a specific, undeniable behavioral detail",
+      "Petra and Cal's estrangement creates interpersonal tension that compounds the survival threat",
+      "Yun's botanical discovery represents a genuine competing priority that tests group cohesion",
+      "Cal's self-preservation choice creates a divergent narrative branch with real consequences for others",
+      "The truth about the original disappearance is mechanically connected to Rex's presence, not coincidental"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "fantasy_s_1",
+    "category": "fantasy",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "In a city where personal memories can be crystallized into glass beads and stored in the Archive, young archivist Wren is assigned to a dying elder named Sable who is methodically destroying her own memory beads before they can be preserved. Wren is tasked with salvaging whatever fragments remain before Sable passes. As Wren reconstructs Sable's life from partial beads, she finds evidence that one memory was not accidentally broken but deliberately hidden — sealed in a casing Sable made herself decades ago. Characters: 2. Emotional arc: from professional curiosity to compassionate understanding. State tracking: memory beads recovered (count), Sable's health status, forbidden memory fragments unlocked. Branch point: whether Wren fully reconstructs the hidden memory against Sable's explicit wish, or accepts the gap.",
+    "goals": [
+      "The memory-bead archival system is established as a believable and consistent world mechanic",
+      "Sable's motivation for destroying her memories is revealed as specific grief rather than generic secrecy",
+      "The hidden memory's partial content is uncovered through legitimate archival process",
+      "The branch choice creates meaningfully different emotional resolutions for both characters"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "fantasy_m_1",
+    "category": "fantasy",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "In an empire where written language carries literal legal power — a signed decree reshapes reality, a forged signature can unmake a life — royal scribe Eli is assigned to transcribe a newly discovered founding text that predates the current dynasty. Overseer Dame Cal restricts access to the original manuscript to prevent politically inconvenient translations. Young apprentice Rin secretly copies fragments during cleaning shifts. As Eli decodes the full text, he discovers it contains a revocation clause that would legally dissolve the emperor's mandate if read aloud by a recognized scribe. Branch points: (1) whether Eli shares the full translation with Rin; (2) whether Eli reveals the revocation clause to the emperor as a warning, or uses it as personal leverage for protection. Characters: 3. Emotional arc: from scholarly focus to political implication. State tracking: translated text percentage, each character's loyalty flags, palace access level.",
+    "goals": [
+      "The literal power of written language is demonstrated through a specific in-world event",
+      "Eli's discovery of the revocation clause is depicted as a gradual, earned revelation",
+      "Rin's secret transcription creates genuine tension about loyalty between characters",
+      "The branch about sharing the translation with Rin creates measurably different knowledge asymmetries",
+      "The final branch about revealing vs. leveraging the clause leads to distinct political consequences"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "fantasy_c_1",
+    "category": "fantasy",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "The Conclave of Seers has prophesied that one of four wandering scholars will restore the collapsed Bridge Between Worlds, the only route between two civilizations now cut off for a generation. Scholar Idris (archive specialist) believes the Bridge was deliberately destroyed, not eroded. Scholar Rue (enchantment theorist) wants to restore it for trade and reputation. Hedge-mage Beck secretly works for a merchant faction that profited enormously from the Bridge's collapse and fears its restoration. Novice seer Pell can perceive possible futures but conceals visions that contradict the prophecy — including one showing that restoration will trigger an unforeseen catastrophe. Branch points: (1) whether Idris exposes Beck's employer mid-journey; (2) whether Pell reveals the catastrophe vision before the final restoration attempt; (3) which scholar contributes the irreplaceable final component. Multiple endings: Bridge restored but catastrophe unfolds / Bridge restored peacefully but Beck's faction gains power / Bridge remains collapsed but the truth of its deliberate destruction is preserved and published. Characters: 4. Emotional arc: from collegial purpose through fractured trust to chosen sacrifice. State tracking: restoration components gathered (list), each character's allegiance flags, Pell's hidden vision revealed or concealed.",
+    "goals": [
+      "Beck's factional conflict of interest is revealed through a specific action rather than told as backstory",
+      "Pell's concealed catastrophe vision creates sustained dramatic tension when withheld through multiple scenes",
+      "The choice of whether to expose Beck changes the political landscape and group dynamics significantly",
+      "Pell's revelation (or non-revelation) of the vision before the final attempt produces distinct consequences",
+      "The three endings reflect genuinely different values: restoration, power, and preservation of truth"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "romance_s_2",
+    "category": "romance",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "During a university library's late-night study hours, graduate student Kai accidentally spills an entire thermos of coffee across researcher Mia's open notebook — a year's worth of handwritten field observations that exist nowhere else. Mortified, Kai offers to spend every remaining evening transcribing the damaged pages from memory fragments Mia dictates. Over two weeks of close work, they discover overlapping intellectual passions and an unexpected ease with each other. Core conflict: Kai's research funding runs out and a compelling position opens in another city — the same week the transcription ends. Characters: 2. Emotional arc: from guilt and obligation to genuine tenderness. State tracking: transcription progress (sessions completed), Kai's affection for Mia, Kai's departure decision flag. Branch point: whether Kai tells Mia about the job opportunity before the final transcription session.",
+    "goals": [
+      "Kai's guilt transitions into genuine connection through specific shared moments during transcription",
+      "Mia's research is described with enough specificity to convey what would truly be lost",
+      "The city opportunity is introduced as a real dilemma, not a convenient obstacle",
+      "The timing of Kai's disclosure about the job creates meaningfully different final conversations"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "romance_m_2",
+    "category": "romance",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Community theater director Noah is deep in rehearsals for the town's centennial anniversary play when Zara, a former professional stage actress, unexpectedly returns to her hometown after a decade away. Noah casts her as the lead — a choice that displaces the original understudy and quietly devastates Noah's childhood friend Dan, who has been part of every production for years and carries unspoken feelings for Noah. Branch points: (1) whether Noah reconsiders and offers the lead role to the understudy after observing Zara's adjustment struggles; (2) whether Noah addresses Dan's barely concealed resentment before opening night or lets it fester until it erupts. Characters: 3. Emotional arc: from artistic ambition through personal reckoning to honest self-knowledge. State tracking: Dan's resentment level, Noah–Zara working relationship stage, Noah's self-awareness flags.",
+    "goals": [
+      "Noah's casting choice is depicted as an artistic decision with observable personal costs",
+      "Zara's return from professional life reveals a specific motivation, not just a generic homecoming",
+      "Dan's resentment is expressed through concrete theatrical and interpersonal actions",
+      "The reconsider-casting branch changes the relational dynamics in subsequent rehearsal scenes",
+      "The confrontation-with-Dan branch creates a specific resolution or rupture before the performance"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "romance_c_2",
+    "category": "romance",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "PhD student Yuki returns to her hometown for an unplanned gap year and takes work at her family's traditional inn. Inn heir Takumi is engaged to Elena, a celebrated city architect, in an arrangement both families view as settled. Yuki's childhood friend Sora, now a local schoolteacher, has never fully recovered from Yuki's earlier departure and makes no secret of his quiet devotion. As Yuki and Takumi grow close through the inn's daily rhythms, it becomes clear that Takumi regards the engagement as a duty, not a choice. Branch points: (1) whether Yuki confronts Takumi about his visible unhappiness with the engagement; (2) whether Elena discovers Takumi's emotional distance through a specific inadvertent disclosure; (3) whether Yuki decides to extend her stay or return to her studies when the gap year ends. Multiple endings: Takumi and Elena reconcile with greater honesty / Takumi ends the engagement and starts over / Yuki and Sora finally acknowledge their unfinished connection. Characters: 4. Emotional arc: from rootlessness through belonging to self-chosen direction. State tracking: Yuki's affection for Takumi, Yuki's affection for Sora, Takumi's engagement satisfaction flags.",
+    "goals": [
+      "Takumi's dissatisfaction with the arranged engagement is shown through specific behavior, not stated directly",
+      "Elena is portrayed with genuine complexity rather than as a simple rival figure",
+      "Sora's devotion is expressed through specific actions across multiple scenes",
+      "Elena's discovery of Takumi's distance triggers an escalation that cannot be undone",
+      "The three endings represent fundamentally different answers to what belonging means for Yuki"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "mystery_s_2",
+    "category": "mystery",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Night-shift reference librarian Remy notices that every Thursday at 2 AM, someone returns books stamped with handwritten annotations in the margins — always in green ink, always signed with a single letter E. The annotations are lucid and scholarly, but over three weeks the tone shifts from analysis to what looks like a coded distress pattern. When the last returned book contains what Remy reads as coordinates to a specific address, Remy must decide what to do before next Thursday. The mystery reveals a person in a controlled domestic situation using the library's drop box as a communication channel. Characters: 2. Emotional arc: from intellectual puzzle to moral urgency. State tracking: annotation clues decoded (count), E's distress signal clarity level, Remy's decision to intervene. Branch point: whether Remy contacts official services or goes to the address alone.",
+    "goals": [
+      "The annotation pattern is established as a consistent and internally coherent cipher across multiple books",
+      "The identity of E and their situation is deduced through logical steps, not accidental discovery",
+      "The discovered domestic situation carries genuine danger with specific and credible details",
+      "The branch choice between official services and direct action leads to meaningfully different risks"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "mystery_m_2",
+    "category": "mystery",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Investigative food critic Petra receives a tip about a restaurant group suspected of systematically mislabeling premium ingredients. She arranges a review visit to their flagship tasting menu. Midway through the dinner, the head chef collapses from what looks like anaphylaxis — but the staff insists he has no known allergies, and the kitchen's allergy log is clean. Line cook Omar appears to know something he is not saying. Sommelier Giles is visibly anxious and steers Petra away from the wine cellar. Branch points: (1) whether Petra uses her press credentials to demand access to the kitchen's supply records on the night; (2) whether Petra names Omar in her field notes as a suspect before confirming the trace evidence she found is definitive. Characters: 3. Emotional arc: from professional detachment to uncomfortable complicity. State tracking: Petra's evidence collection flags, Omar's suspicion level, kitchen access gained.",
+    "goals": [
+      "The chef's collapse is shown to be suspicious through at least two specific, observable inconsistencies",
+      "Petra's press credentials create a genuine power asymmetry in how information can be accessed",
+      "Omar's evasiveness is depicted through specific behavioral choices, not just vague nervousness",
+      "The credentials branch changes which evidence Petra can obtain before the trail goes cold",
+      "The story resolves with concrete accountability assigned to a specific person or system"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "mystery_c_2",
+    "category": "mystery",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Marine archaeologist Dr. Orin surfaces from a dive with video evidence of a shipwreck that matches a vessel the government declared lost to weather in 1943 — a cover story for a wartime operation that killed three hundred civilians. Historian Priya has built her reputation on the official account and fears that exposure will destroy her grandfather's legacy. Freelance photographer Kim has already sent images of the wreck to three outlets and cannot be uninformed. Government archivist Ben is operating under standing orders to ensure nothing surfaces from this specific wreck. Branch points: (1) whether Orin shares the full video with Kim before confronting Ben; (2) whether Priya's family connection to the cover-up is revealed publicly rather than in private; (3) whether Orin submits findings through academic channels or to an independent journalist. Multiple endings: truth fully published with institutional reckoning / key records sealed but partial truth preserved / Orin's silence traded for continued research funding. Characters: 4. Emotional arc: from scholarly discovery through institutional pressure to personal reckoning. State tracking: evidence dissemination status, Priya's secret exposure flag, Ben's orders origin revealed flag.",
+    "goals": [
+      "The shipwreck's connection to the specific cover-up is established through verifiable physical evidence",
+      "Priya's family connection is uncovered through the investigation itself, not stated as prior backstory",
+      "Kim's already-sent images create an irreversible information leak that cannot be suppressed",
+      "Ben's orders are traced to a specific institutional authority, not left as generic bureaucracy",
+      "The three endings reflect genuine trade-offs between truth, legacy, and professional survival"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "horror_s_2",
+    "category": "horror",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Night-shift security guard Bex is hired by an insurance company to conduct a routine presence survey at a condemned textile factory awaiting demolition. The only other person on site is elderly caretaker August, who has maintained the building for decades and is contracted through the end of the week. At 2 AM, the elevator on the east wing activates and rises to the third floor, which August told Bex during orientation to ignore entirely. As Bex investigates the lower floors, she finds evidence that August has been visiting the third floor regularly and recently. State tracking: Bex's flashlight battery, floors inspected (count), August's trust level (cooperative → evasive → hostile). Characters: 2. Emotional arc: from skeptical routine to cornered certainty. Branch point: whether Bex confronts August directly about what is on the third floor or investigates it herself first.",
+    "goals": [
+      "August's warning about the third floor is delivered in a way that creates specific dread without explanation",
+      "The self-activating elevator is presented as a concrete, physically documented anomaly",
+      "Bex's diminishing flashlight battery creates a genuine constraint on her investigation",
+      "The confrontation branch and the self-investigation branch reveal the truth through different means with different costs"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "horror_m_2",
+    "category": "horror",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Disaster relief coordinator Sam arrives by helicopter at a remote valley village after reports of a landslide that cut road access. Village elder Dora greets Sam with organized composure and an account of the slide that matches no geological pattern Sam knows. The sole emergency respondent who was already on site, Viktor, pulls Sam aside and gives a completely different timeline — one that implies the road was blocked deliberately, from inside the valley. Sam must decide whom to trust and find a way out before the helicopter's return window closes. Branch points: (1) whether Sam accepts Dora's account or pursues Viktor's version, shaping which parts of the village Sam is allowed to access; (2) whether Sam attempts to leave alone with the evidence she has gathered or waits to take both Dora and Viktor out. Characters: 3. Emotional arc: from professional mission focus to isolated, uncertain survival. State tracking: Sam's trust in Dora/Viktor (separate flags), available exits map, food supply remaining.",
+    "goals": [
+      "The contradiction between Dora's and Viktor's accounts is specific and cannot be reconciled",
+      "Sam's trust assessment of each character is shaped by concrete events, not intuition alone",
+      "The road's deliberate blockage is confirmed through a physical detail Sam discovers herself",
+      "The trust-choice branch determines which parts of the valley Sam can access and what she finds there",
+      "The departure branch creates distinct consequences for Sam and for both potential witnesses"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "horror_c_2",
+    "category": "horror",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "In a deep-sea research submersible running a twelve-day survey mission, four crew members lose communication with the surface after descending past the planned maximum depth. Mission commander Holt insists it was instrument failure. Marine psychologist Dr. Faye's behavioral monitoring of crew member Seo — a civilian volunteer oceanographer — flags anomalies consistent with acute dissociation starting two days ago, following an unscheduled solo dive Seo performed without logging. Engineer Mara begins finding systems failures that only affect equipment Seo has physically handled. Branch points: (1) whether Faye recommends confining Seo before formal confirmation of her assessment; (2) whether Mara reveals that the descent past the planned depth was not accidental — she was instructed by Seo; (3) whether Holt chooses an emergency surface ascent or pushes on to the anomaly Seo keeps directing them toward. Multiple endings: full crew surfaces with anomaly evidence / partial crew surfaces with Seo remaining; anomaly encountered but not understood / Mara's revelation exposes the dive as deliberate and changes the ending. Characters: 4. Emotional arc: from professional discipline through creeping suspicion to existential rupture. State tracking: oxygen reserve, hull integrity status, Faye's psychological assessment flags per crew member, Seo's behavioral state.",
+    "goals": [
+      "Seo's behavioral anomalies are established through specific, clinically observable changes over multiple scenes",
+      "Faye's conflict with Holt over command authority is expressed through concrete disagreements, not abstract tension",
+      "Mara's revelation about the intentional depth creates a second, independent betrayal layer",
+      "The early-confinement branch produces a measurably different crew dynamic in subsequent scenes",
+      "The three endings each assign different fates to Seo and the anomaly, with different explanatory completeness"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "fantasy_s_2",
+    "category": "fantasy",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "In a war-scarred frontier kingdom, traveling healer Cade arrives at a village where the harvest crops have inexplicably reversed their growth cycle — grain stalks are shrinking back toward seed, vegetables are returning to bud. The village elder Renne insists this is a curse invoked by a forgotten agricultural deity whose name was expunged from official records after the last war. Cade, trained only in natural medicine, has never encountered anything that cannot be explained biologically. The harvest will be entirely gone in four days. Characters: 2. Emotional arc: from empirical skepticism to humbled acceptance. State tracking: Cade's medical supplies remaining, days until harvest failure, knowledge of the curse gained (flags). Branch point: whether Cade performs Renne's traditional ritual or applies an untested botanical intervention.",
+    "goals": [
+      "The reversed crop growth is described with specific, observable biological details that defy normal explanation",
+      "Cade's scientific framework is challenged by at least one phenomenon that has no natural explanation",
+      "Renne's account of the forgotten deity includes concrete historical detail, not vague mythology",
+      "The branch choice between ritual and botanical remedy leads to genuinely different outcomes for the harvest"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "fantasy_m_2",
+    "category": "fantasy",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "In a desert city-state governed by a merchant guild, physician Dr. Oran is summoned by guild master Nessa to treat a political prisoner suffering from a progressive wasting illness no standard medicine can slow. In the holding cell, Oran discovers that guard Torres has been supplying the prisoner with contraband compounds sourced from an exiled alchemist — compounds that appear to delay but not cure the illness. Oran determines that the illness is magically induced and that the prisoner holds navigational knowledge that would allow trade routes to bypass the guild entirely, breaking the guild's monopoly. Branch points: (1) whether Oran reports Torres's contraband supply to Nessa; (2) whether Oran attempts to cure the magically induced illness knowing that the prisoner's recovery will directly threaten the guild's power structure. Characters: 3. Emotional arc: from medical objectivity through political revelation to moral compromise. State tracking: prisoner's health level, Oran's guild standing, Oran's knowledge of the illness's magical origin.",
+    "goals": [
+      "The prisoner's wasting illness is established as magically induced through Oran's specific diagnostic process",
+      "Torres's contraband supply is discovered through Oran's own observation, not a confession",
+      "The navigational knowledge the prisoner holds is described in concrete terms, not left as vague political MacGuffin",
+      "The reporting branch changes Oran's access to the prisoner and information in measurable ways",
+      "The cure branch creates a concrete political consequence that the story cannot walk back"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "fantasy_c_2",
+    "category": "fantasy",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Deep beneath a dying city, engineer Asha has maintained the central sun-engine alone for twenty years since its original crew retired. When the engine begins exhibiting failure patterns she cannot diagnose, the city council sends a repair team: designer Kite, who drew the engine's original schematics and has spent two decades knowing there is a structural flaw in them; young mechanic Tomas, who joined believing the engine is legendary and cannot fail; and city planner Renata, who has already quietly arranged a surface evacuation route and intends to use this crisis as justification to activate it. Branch points: (1) whether Kite confesses the original design flaw to Asha before or after the crisis peaks; (2) whether Renata's evacuation plan is discovered by the team before she reveals it; (3) whether the team commits to repairing the engine or triggers the controlled shutdown to enable evacuation. Multiple endings: engine repaired and city preserved with Kite's flaw documented / engine fails but full evacuation succeeds / partial collapse with surface route opened. Characters: 4. Emotional arc: from technical pride through institutional betrayal to communal survival. State tracking: engine stability level (high/medium/low/critical), Kite's confession flag, evacuation readiness status, Renata's council trust rating.",
+    "goals": [
+      "The engine's failure patterns are described as specific, observable symptoms Asha cannot account for",
+      "Kite's knowledge of the original design flaw creates a guilt arc that spans the entire narrative",
+      "Renata's secret evacuation plan is revealed through a specific discoverable detail, not a confession",
+      "The timing of Kite's confession changes the group's problem-solving options in a measurable way",
+      "The three endings each represent a different answer to the question of preservation versus survival"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "romance_s_3",
+    "category": "romance",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Florist apprentice Petra prepares weekly deliveries to the residents of an old apartment building. One tenant — reclusive composer Marcus in the top-floor flat — always requests the same flowers and always answers the door by hand rather than using the buzzer. Over several visits, Petra learns that Marcus composes prolifically but has never allowed anyone to hear his work since a conservatory humiliation years earlier. Petra begins leaving handwritten notes with each delivery requesting a single piece played quietly with the window open. Core conflict: Marcus receives a conservatory teaching position in another city and must decide before Petra's next scheduled delivery. Characters: 2. Emotional arc: from professional pleasantness to quiet longing. State tracking: Marcus's openness to sharing music (closed → curious → open), Petra's affection score. Branch point: whether Petra confesses her feelings before learning about Marcus's position offer.",
+    "goals": [
+      "The handwritten note exchange creates a specific and distinctive communication dynamic between the two",
+      "Marcus's music is described with enough concrete detail to convey the emotional cost of never sharing it",
+      "Petra's feelings are revealed through specific repeated behaviors, not an internal monologue",
+      "The timing of Petra's confession relative to the position news creates a meaningfully different final scene"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "romance_m_3",
+    "category": "romance",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Marine biologist Dr. Cora is in the third week of a remote island research stay when supply vessel captain Finn arrives for the monthly provisioning run, accompanied by his assistant Jules. Cora gradually realizes that Jules is Finn's former long-term partner, on this trip specifically to attempt a reconciliation. Finn has not disclosed this to Cora, and Cora and Finn have developed an easy rapport during Finn's previous three supply runs this season. When a sudden storm delays the vessel's departure by four days, the dynamic between all three becomes increasingly strained. Branch points: (1) whether Cora confronts Finn about Jules's real purpose on the trip after she figures it out; (2) whether Finn extends the departure delay by a further two days for Cora's research needs — a decision Jules interprets as a clear signal. Characters: 3. Emotional arc: from practical alliance through complicated affection to honest reckoning. State tracking: Cora–Finn affection score, Cora's knowledge of Jules's purpose flag, Finn's departure delay decision.",
+    "goals": [
+      "Jules's real purpose on the trip is withheld from Cora through specific, credible misdirection",
+      "The forced storm delay creates genuine interpersonal closeness through specific shared activities or events",
+      "Cora's discovery of Jules's history with Finn creates a specific and irreversible turning point",
+      "The departure-delay branch is interpreted differently by Jules and Cora in ways that affect all three relationships",
+      "The story acknowledges the genuine complexity of all three characters' situations rather than assigning clear fault"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "romance_c_3",
+    "category": "romance",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Freelance literary translator Caden is hired for a six-month project accompanying celebrity travel journalist Reese across five countries. Reese's publicist Morgan controls every aspect of Reese's public persona and views Caden as a liability — too candid, too curious, and too likely to see behind the curated image. Over five stops, Caden discovers that Reese's carefully maintained persona conceals a chronic fear of abandonment rooted in a specific public failure years ago, while Caden carries unresolved grief over a long-distance relationship that collapsed without resolution. Branch points: (1) whether Caden discloses Reese's private backstory to a competing journalist who makes an approach mid-project; (2) whether Caden confronts Morgan about her deliberate interference with Caden's access to Reese; (3) whether Caden chooses to extend the contract beyond the six months or returns home when the project ends. Multiple endings: professional partnership becomes a genuine relationship / Caden departs with clarified purpose but not with Reese / Reese abandons the project entirely to live without the public persona. Characters: 4. Emotional arc: from professional detachment through mutual recognition to chosen vulnerability. State tracking: Caden–Reese affection score, Morgan's interference level, Caden's departure decision flag.",
+    "goals": [
+      "Reese's fear of abandonment is revealed through a specific, observable behavioral pattern across multiple stops",
+      "Morgan's interference with Caden's access is depicted through concrete actions, not generalized antagonism",
+      "Caden's unresolved grief is expressed through a specific recurring behavior rather than direct statement",
+      "The journalist-disclosure branch creates a permanent, irreversible shift in Reese's trust level",
+      "The three endings reflect genuinely different answers to whether visibility and connection are compatible"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "mystery_s_3",
+    "category": "mystery",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Village pharmacist Suki fills a new prescription that she immediately recognizes cannot coexist safely with the patient's existing medications — a combination that would cause severe cardiac arrhythmia within hours. The prescribing physician's name on the form is Dr. Haas, a respected local doctor, but when Suki calls to query the prescription, Dr. Haas has no record of writing it — and her prescription pad was reported stolen two weeks ago. Suki must verify the fraud and protect the patient before the medication is collected. Characters: 2. Emotional arc: from professional doubt to determined protective action. State tracking: evidence of fraud gathered (flags), Suki's pharmacy log access, patient's collection timeline. Branch point: whether Suki reports her suspicion to the medical board before independently confirming the stolen pad connection.",
+    "goals": [
+      "The chemical incompatibility between the prescriptions is established as a specific and verifiable medical detail",
+      "The stolen prescription pad connection is traced through a concrete investigative step Suki takes herself",
+      "The patient's imminent collection creates a genuine and specific time pressure in the narrative",
+      "The report-before-confirming branch creates a meaningful difference in professional risk and evidence integrity"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "mystery_m_3",
+    "category": "mystery",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "In a small coastal artists' colony, sculptor Ward discovers that three of the twelve competition submissions have been quietly swapped for high-quality forgeries — close enough to fool a casual inspection but not a maker. Gallery curator Nadia refuses to alert the competition judges or the authorities, citing reputational damage to the colony that would take years to repair. Emerging sculptor Kira tells Ward in private that she has circumstantial evidence suggesting the thief is Ward himself, based on residue from his studio materials found on one of the forged pieces. Branch points: (1) whether Ward goes to Nadia or Kira first with his evidence — shaping who controls information going forward; (2) whether the real thief is exposed publicly at the opening ceremony or confronted privately before it. Characters: 3. Emotional arc: from accusation and suspicion through uncomfortable solidarity. State tracking: each character's evidence flags, Nadia's suppression effort level, Ward's clearing-his-name progress.",
+    "goals": [
+      "The forgeries are identified through at least two specific physical or technical differences from the originals",
+      "Nadia's motivation for suppression is grounded in a specific past incident, not generic reputation management",
+      "Kira's circumstantial evidence against Ward is plausible enough to create genuine ambiguity",
+      "The first-disclosure choice shapes information flow in ways that affect which evidence each character controls",
+      "The public-versus-private exposure branch creates different consequences for the colony's immediate future"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "mystery_c_3",
+    "category": "mystery",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Biologist Dr. Lane, eleven days into a fourteen-day rotation at a remote Arctic research station, discovers that a colleague's experiment dataset has been altered retroactively — timestamps changed, control values adjusted, a finding erased. Station commander Rivas dismisses it as a calibration correction and closes the matter. Technician Sol has visibly been covering for whoever made the alteration, and their behavior changes sharply when Lane mentions the station's industry sponsor. Outside communications are limited to scheduled satellite windows for the next three days due to storm interference. Branch points: (1) whether Lane confronts Sol directly or submits a formal incident report through Rivas first; (2) whether the industry sponsor's specific contractual requirement that drove the alteration is uncovered mid-investigation; (3) whether Lane acts before the storm clears or waits for rescue contact. Multiple endings: the saboteur is identified and evidence is transmitted before the window closes / the evidence is destroyed before rescue / Lane escapes with partial documentation and tells the story from the outside. Characters: 4. Emotional arc: from methodical inquiry through institutional obstruction to desperate clarity. State tracking: data alteration evidence gathered (flags), Sol's cover-up status, sponsor requirement revealed flag, remaining satellite window hours.",
+    "goals": [
+      "The retroactive data alteration is established through specific timestamp or value discrepancies Lane identifies",
+      "The industry sponsor's contractual requirement that drove the alteration is uncovered through a concrete step",
+      "Sol's cover-up behavior becomes specific and verifiable as Lane accumulates evidence",
+      "The confront-Sol versus report-to-Rivas branch produces different information trajectories for the investigation",
+      "The three endings differ in how much evidence survives and who carries the knowledge out of the station"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "horror_s_3",
+    "category": "horror",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "Marine biologist Cam and junior research assistant Theo are stranded overnight on an offshore monitoring buoy after their research vessel's engine fails. The backup radio has only enough battery charge for a single distress call. As they wait through the night, temperature readings from the sensors below the buoy begin showing anomalies that neither can explain — the water around them is significantly warmer than the surrounding ocean and growing warmer, and something large is making slow, deliberate circles beneath the surface. Theo's ankle is swollen from a fall during the engine failure. State tracking: radio battery charge remaining, backup beacon fuel reserve, Theo's injury status (mobile → limited → immobile). Characters: 2. Emotional arc: from inconvenienced pragmatism to controlled primal fear. Branch point: whether Cam uses the single radio charge to transmit a distress call or to broadcast their sensor data to the research institute.",
+    "goals": [
+      "The water temperature anomalies are described as specific, measurable instrument readings that contradict the baseline",
+      "The circling presence beneath the surface is implied through indirect sensor evidence, not direct sighting",
+      "Theo's deteriorating ankle creates a concrete and escalating physical constraint on the narrative",
+      "The final radio charge decision reflects a genuine conflict between personal survival and scientific duty"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "horror_m_3",
+    "category": "horror",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "During a citywide power outage caused by a grid failure, building manager Ines, elderly tenant Mr. Park, and delivery contractor Renzo become trapped in a stuck elevator between the ninth and tenth floors of a forty-story residential tower. Ines has an emergency override code for the elevator control panel but the panel is unresponsive. When Ines connects her phone to the building's maintenance network, she discovers the outage was triggered from a manual switch on the fourteenth floor — meaning someone in the building deliberately cut the power. Mr. Park requires medication that is in his apartment and becomes an increasing concern. Renzo has been contracted to deliver a sealed package to apartment 14C and has been evasive about its contents. Branch points: (1) whether Ines attempts an alternative override immediately or waits for building maintenance to arrive; (2) whether Renzo voluntarily discloses what is in the package when pressed by Ines. Characters: 3. Emotional arc: from inconvenience through realization to genuine threat. State tracking: Ines's elevator override options remaining, Mr. Park's medical urgency level, Renzo's disclosure status.",
+    "goals": [
+      "The manual trigger on the fourteenth floor is established through a specific, reproducible technical discovery",
+      "Mr. Park's medical need creates a time pressure that is tracked concretely across multiple scenes",
+      "Renzo's package destination creates credible stakes for reaching the fourteenth floor specifically",
+      "The immediate-override branch leads to a different physical confrontation than waiting does",
+      "Renzo's disclosure (or refusal) changes the power dynamics within the group in a measurable way"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "horror_c_3",
+    "category": "horror",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Four climate scientists — lead researcher Dr. Voss, fieldwork specialist Rika, data analyst Jun, and logistics coordinator Beck — are conducting a routine fourteen-day observation stay at a remote winter cabin. On day six, their shared expedition log begins containing entries none of them wrote — and the entries are accurate predictions of the following day's events, written in a rotating style that mimics each scientist's own. Beck immediately wants to destroy the log and dismiss it. Voss wants to document and study it. On day eight, Rika and Jun independently verify that the predictions are subtly steering the group's behavior: small environmental cues are being arranged to make the written outcomes more likely. Branch points: (1) whether Voss continues logging against Beck's escalating objection; (2) whether Rika and Jun disclose their steering discovery to Voss and Beck before acting on it; (3) whether the group attempts early emergency evacuation or agrees to follow the final log entry's instructions, which promise a way home. Multiple endings: group evacuates with the log and evidence intact / Beck destroys the log and the truth is lost with it / one scientist remains voluntarily in accordance with the final entry. Characters: 4. Emotional arc: from scientific curiosity through collective unease to individual compliance. State tracking: each character's psychological stability (stable → shaken → compromised), days remaining, log entry accuracy confirmed (count), group cohesion level.",
+    "goals": [
+      "The log's predictions are specific enough to be compared against actual subsequent events in the narrative",
+      "The behavioral steering discovery is demonstrated through a specific, repeatable test Rika and Jun perform",
+      "Beck's motivation for destroying the log is established as personal fear rather than collective rationality",
+      "The decision to continue logging versus destroy creates irreversible consequences for subsequent scenes",
+      "The three endings each represent a different level of individual agency versus compliance with the log's instructions"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "fantasy_s_3",
+    "category": "fantasy",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "In a coastal region where enchantment is slowly fading from the world, lighthouse keeper Marsh maintains the last operational magical beacon — a flame that guides ships through a treacherous reef that charts cannot reliably map. The beacon's power is finite and has been declining for years; Marsh estimates two or three more winters at most. When battered sailor Fen arrives on a leaking vessel carrying an encrypted star map that only the beacon's light can decode, Marsh faces a dilemma: using the beacon to decode the map will consume a significant portion of its remaining power, but the map reportedly leads to a source of renewed magical energy. Characters: 2. Emotional arc: from stubborn guardianship to reluctant hope. State tracking: beacon remaining power (high → medium → low), Fen's ship repair status, star map sections decoded. Branch point: whether Marsh uses the beacon's power to fully decode the star map or preserves the power for the coming winter shipping season.",
+    "goals": [
+      "The beacon's declining power is established as a concrete and measurable resource from the first scene",
+      "The decoded portions of the star map reveal specific and meaningful content, not just symbolic hints",
+      "Marsh's guardianship ethic is challenged through a specific argument Fen makes, not just implicit pressure",
+      "The branch choice creates meaningfully different consequences for both the ships Marsh protects and the world beyond"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+    "id": "fantasy_m_3",
+    "category": "fantasy",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "Navigator Sola is charting a new sea route through contested territorial waters when her vessel is approached and boarded — peacefully but without warning — by a rival ship under the command of Captain Maren, who claims the route falls within her nation's treaty rights. Sola's first mate Dove privately shows Sola that Maren's navigational charts appear to have been altered — key boundary markers have been moved. Rather than triggering a confrontation at sea, Maren proposes a joint survey expedition to establish legitimate coordinates for both nations. Branch points: (1) whether Sola confronts Maren directly about the altered charts before or after agreeing to the joint survey; (2) whether Dove's attempt to quietly sabotage one of Maren's instruments is discovered before or after Sola commits to the joint expedition. Characters: 3. Emotional arc: from territorial suspicion through guarded pragmatism to uncertain collaboration. State tracking: Sola's diplomatic flags, Dove's sabotage progress, Maren's trust level.",
+    "goals": [
+      "The chart alteration is identified through a specific, visually or logically verifiable inconsistency",
+      "Dove's sabotage attempt is depicted with enough detail to create credible tension about its discovery",
+      "The joint expedition proposal represents a genuine ideological shift that not all characters accept equally",
+      "The timing of Sola's chart confrontation changes the diplomatic status of any subsequent agreement",
+      "Dove's sabotage discovery creates an independent conflict layer that must be addressed separately"
+    ],
+    "max_scenes_hard": 12
+  },
+  {
+    "id": "fantasy_c_3",
+    "category": "fantasy",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "In a border village, healer Mira discovers that the spreading plague afflicting her region is not biological — it is grief given physical form, caused by a mass death of soldiers whose names were struck from all official records after a disgraced military campaign forty years ago. The only surviving record of the soldiers' names is held by retired war archivist Calder, who fears prosecution for possessing documents classified as destroyed. Wandering witness Orin, a survivor of the campaign, claims he can name every fallen soldier from memory. Magistrate Elara holds local authority and is under orders from the capital to suppress any inquiry that would embarrass the military command. Branch points: (1) whether Mira persuades Calder to release the name roster publicly or only privately to Mira; (2) whether Orin's oral testimony is accepted by the village as sufficient without written documentation; (3) whether Elara defies her orders to authorize a public naming ceremony that could lift the plague. Multiple endings: all names spoken publicly and plague lifted / partial naming achieves partial relief but suppression continues / ceremony is suppressed but an underground naming tradition begins. Characters: 4. Emotional arc: from desperate cure-seeking through political grief to collective healing. State tracking: names recovered (count), plague severity level (critical → moderate → lifting), Calder's legal risk exposure flag, Elara's official authorization status.",
+    "goals": [
+      "The plague's grief origin is established through specific, observable symptoms that distinguish it from natural illness",
+      "Calder's fear of prosecution is grounded in a specific legal mechanism, not general anxiety",
+      "Orin's oral memory is tested for credibility within the story through a concrete verification moment",
+      "Elara's defiance of orders creates a specific and documented political consequence for her authority",
+      "The three endings reflect meaningfully different degrees of collective acknowledgment and the healing that follows"
+    ],
+    "max_scenes_hard": 15
+  }
+]

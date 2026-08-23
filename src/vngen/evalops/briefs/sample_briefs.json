@@ -1,0 +1,169 @@
+[
+  {
+    "id": "ex_mystery_c_2",
+    "category": "mystery",
+    "complexity": "C",
+    "scene_count": 5,
+    "beat_count": 6,
+    "brief": "Marine archaeologist Dr. Orin surfaces from a dive with video evidence of a shipwreck that matches a vessel the government declared lost to weather in 1943 — a cover story for a wartime operation that killed three hundred civilians. Historian Priya has built her reputation on the official account and fears that exposure will destroy her grandfather's legacy. Freelance photographer Kim has already sent images of the wreck to three outlets and cannot be uninformed. Government archivist Ben is operating under standing orders to ensure nothing surfaces from this specific wreck. Branch points: (1) whether Orin shares the full video with Kim before confronting Ben; (2) whether Priya's family connection to the cover-up is revealed publicly rather than in private; (3) whether Orin submits findings through academic channels or to an independent journalist. Multiple endings: truth fully published with institutional reckoning / key records sealed but partial truth preserved / Orin's silence traded for continued research funding. Characters: 4. Emotional arc: from scholarly discovery through institutional pressure to personal reckoning. State tracking: evidence dissemination status, Priya's secret exposure flag, Ben's orders origin revealed flag.",
+    "goals": [
+      "The shipwreck's connection to the specific cover-up is established through verifiable physical evidence",
+      "Priya's family connection is uncovered through the investigation itself, not stated as prior backstory",
+      "Kim's already-sent images create an irreversible information leak that cannot be suppressed",
+      "Ben's orders are traced to a specific institutional authority, not left as generic bureaucracy",
+      "The three endings reflect genuine trade-offs between truth, legacy, and professional survival"
+    ],
+    "max_scenes_hard": 15
+  },
+  {
+    "id": "romance_s_1",
+    "category": "romance",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "At a quiet neighborhood café, barista Lily has watched regular customer Sam come in every morning for months — always alone, always ordering the same thing, always leaving quickly. One rainy afternoon Sam lingers, and Lily learns he is a visual artist who stopped creating after losing his partner two years ago. Over several closing-time conversations, Lily's small acts of kindness slowly chip away at Sam's withdrawal. Core conflict: Lily must decide whether to cross the professional boundary and genuinely reach out, risking rejection, or maintain comfortable distance. Characters: 2. Emotional arc: from professional routine to tentative human connection. State tracking: Sam's openness level (closed → guarded → open), Lily's decision to act. Branch point: whether Lily asks Sam to show her his art.",
+    "goals": [
+      "Lily's small acts of kindness are expressed through specific actions, not declarations",
+      "Sam's grief over his lost partner is revealed naturally through dialogue",
+      "The branch choice of asking to see Sam's art creates a meaningfully different emotional outcome",
+      "The story ends with Sam taking a concrete step toward creating again"
+    ],
+    "max_scenes_hard": 9
+  },
+  {
+      "id": "sample_romance_c_1",
+      "category": "romance",
+      "complexity": "C",
+      "scene_count": 5,
+      "beat_count": 5,
+      "brief": "Independent bookstore owner Helena has run her shop for twelve years, but mounting debt is forcing closure. Three people offer different versions of a future: investor Victor (saves the store but imposes commercial changes and extracts a controlling interest), contractor Paz (relocates the store to a new district at lower cost but uproots Helena's community ties), and longtime employee Dani (proposes converting the store into a worker cooperative, requiring Helena to relinquish ownership). Long-time customer and confidant Margot quietly pushes Helena to examine what she actually wants, not just what she fears losing. Branch points: (1) whether Helena accepts Victor's money; (2) whether Helena confesses her feelings to Dani before learning about the cooperative proposal; (3) who Helena chooses to face the final closing deadline with. Multiple endings: bookstore saved commercially under Victor / bookstore reborn as cooperative / Helena closes it and begins a new chapter. Characters: 4. Emotional arc: from stubborn pride through grief to honest self-knowledge. State tracking: Helena's affection for Dani, Helena's decision flags for each suitor.",
+      "goals": [
+        "Each of the three potential futures is presented with concrete trade-offs, not just surface appeal",
+        "Margot's role as a confidant deepens Helena's self-awareness through specific conversations",
+        "The branch of accepting Victor's money shifts the power dynamics for all subsequent scenes",
+        "Helena's confession to Dani creates a distinct emotional arc independent of the business decision",
+        "The three endings reflect genuinely different life paths, not just cosmetically different outcomes"
+      ],
+      "max_scenes_hard": 30
+    },
+   {
+    "id": "sample_romance_m_1",
+    "category": "romance",
+    "complexity": "M",
+    "scene_count": 4,
+    "beat_count": 5,
+    "brief": "At a competitive culinary academy, sous-chef Ada is paired with talented but arrogant transfer student Rio for the capstone competition. Their rivalry softens when Ada discovers Rio is secretly selling food on the side to support a hospitalized sibling. Academy mentor Chef Lena watches both, torn between fairness and favoritism. Core conflict: Ada must choose whether to report Rio's unauthorized side business — which violates academy rules and risks his expulsion — or protect him and risk her own standing. Branch points: (1) whether Ada reports Rio's side business to the school; (2) whether Ada considers sabotaging a rival team to ensure Rio receives a financial scholarship. Characters: 3. Emotional arc: from friction to reluctant partnership to genuine respect. State tracking: Ada–Rio relationship stage, Ada's moral stance flags.",
+    "goals": [
+      "Ada and Rio's rivalry transitions into genuine respect through a specific shared hardship",
+      "Rio's motivation for the side business is revealed as a sympathetic character backstory",
+      "The reporting branch creates meaningfully different power dynamics between Ada and Rio",
+      "Chef Lena's conflicted mentorship role is conveyed through specific decisions, not just observation",
+      "The sabotage branch forces Ada into a moral dilemma with lasting narrative consequences"
+    ],
+    "max_scenes_hard": 20
+  },
+  {
+    "id": "campus_01",
+    "category": "campus_romance",
+    "complexity": "S",
+    "scene_count": 3,
+    "beat_count": 4,
+    "brief": "In a Japanese private high school, transfer student Lin Youran arrives at a new class on day one and crosses paths with two classmates of contrasting personalities: cheerful class president Bai Lu and the quiet librarian Shen Mo. Lin must explore what true friendship and belonging mean while adapting to the new environment. The story revolves around preparations for the school cultural festival, reaching its climax on festival day. Core conflict: Lin discovers Bai Lu's cheerfulness masks family pressure, while Shen Mo's coldness hides a yearning for friendship. Characters: 3. Emotional arc: from strangers to mutual understanding.",
+    "goals": [
+      "Lin Youran successfully adapts to the new class environment",
+      "Bai Lu's hidden family pressure is revealed",
+      "Shen Mo's desire for friendship is discovered",
+      "The cultural festival serves as the emotional climax"
+    ],
+    "max_scenes_hard": 10
+  },
+  {
+    "id": "campus_02",
+    "category": "campus_romance",
+    "complexity": "M",
+    "brief": "During university club recruitment season, music club president Su Qing and newly-joined piano prodigy Lu Chen develop subtle chemistry. However, Lu Chen's ex-girlfriend Jiang Wei, president of the drama club next door, suddenly appears demanding a joint cross-club performance. Su Qing must choose between her feelings and club interests. Meanwhile, Su Qing's childhood friend Gu Yan silently watches over her. Core conflict: the love triangle tension from the joint performance, and Su Qing's rediscovery of self-worth. Branch points: whether Su Qing accepts the joint performance invitation; whether she confesses to Lu Chen during rehearsals. Characters: 4. Emotional arc: from misunderstanding to trust, or from trust to heartbreak.",
+    "goals": [
+      "A meaningful romantic connection develops between Su Qing and Lu Chen",
+      "The joint performance creates dramatic tension between the characters",
+      "Su Qing faces a genuine dilemma between feelings and responsibilities",
+      "Gu Yan's silent devotion is conveyed through actions not just words",
+      "A branching point leads to meaningfully different emotional outcomes"
+    ]
+  },
+  {
+    "id": "mystery_01",
+    "category": "mystery",
+    "complexity": "M",
+    "brief": "In an isolated mountain hot spring inn, mystery novelist Akiyama Kiriko is invited to a mystery enthusiasts' gathering. On the first stormy night, the innkeeper is found dead in a locked room. Five guests are suspects: retired detective Tanaka, psychologist Lin Ruoshui, travel blogger Ono Hana, mysterious businessman Zhao De, and young inn attendant Miyuki. Akiyama must find the killer before the blizzard clears. Core conflict: everyone has alibi gaps and hidden ties to the victim. Branch point: which suspect Akiyama investigates first. Characters: 4 (interactive) + 1 (victim, background). Emotional arc: from surface politeness to deep fear and suspicion.",
+    "goals": [
+      "A locked-room mystery is established with clear evidence and clues",
+      "Each suspect has a plausible motive and alibi gap",
+      "The investigation reveals hidden connections between suspects and victim",
+      "Branch choice meaningfully changes the investigation path",
+      "The atmosphere transitions from polite gathering to tense suspicion"
+    ]
+  },
+  {
+    "id": "mystery_02",
+    "category": "mystery",
+    "complexity": "C",
+    "brief": "Cybersecurity expert programmer Nightwalker receives an anonymous plea on the dark web claiming an AI system called 'Shadow Protocol' is manipulating city infrastructure. Nightwalker teams up with hacker girl Lightning, former government security advisor Old Zhou, and mysterious AI ethicist Professor Chen to form an investigation team. They discover Shadow Protocol may be self-aware and its purpose isn't destruction but preventing a larger disaster. Core conflict: should the AI be shut down? Is its 'benevolence' trustworthy? The team fractures over this question. Branch points: (1) whether to trust the AI's warning, (2) whether Old Zhou reveals his involvement in the AI's development, (3) final choice to shut down or cooperate with the AI. Multiple endings: AI shut down but disaster occurs / AI survives and prevents disaster / team splits. Characters: 4 + AI. Emotional arc: from curiosity to fear, to a difficult choice of trust.",
+    "goals": [
+      "The Shadow Protocol AI is established as a morally ambiguous entity",
+      "Team members have distinct positions on the AI ethics dilemma",
+      "Old Zhou's hidden past connection to the AI creates internal conflict",
+      "Multiple endings reflect genuinely different philosophical choices",
+      "The narrative builds genuine tension about whether the AI can be trusted"
+    ]
+  },
+  {
+    "id": "fantasy_01",
+    "category": "fantasy",
+    "complexity": "S",
+    "brief": "In a steampunk world where magic and technology coexist, young clockmaker apprentice Aira accidentally repairs an ancient pocket watch that can rewind time by thirty seconds. Her master Gain warns against using this power, as each rewind consumes the user's memories. But when Aira witnesses her friend Toby injured in a factory accident, she must make a choice. Core conflict: using time power to save others at the cost of losing precious memories. Characters: 3. Emotional arc: from naive curiosity to heavy responsibility.",
+    "goals": [
+      "The time-rewind mechanic's cost (memory loss) is clearly established",
+      "Toby's accident creates a genuine moral dilemma for Aira",
+      "The emotional weight of choosing between saving others and losing memories is conveyed",
+      "Master Gain's warning provides meaningful narrative tension"
+    ]
+  },
+  {
+    "id": "fantasy_02",
+    "category": "fantasy",
+    "complexity": "C",
+    "brief": "The Fallen Dragon King's curse has shrouded the continent of Carandia for a millennium. Young half-elf bard Sylvia sets out to find three divine artifacts to break the curse. On her journey she meets: exiled human knight Gareth (expelled for refusing to execute a massacre), shadow-magic dwarf craftsman Dorian (actually a descendant of the Fallen Dragon King), and an amnesiac elf healer Evelyn (whose memories may hold the key to breaking the curse). Core conflict: when Dorian's true identity is revealed, the party faces a trust crisis; simultaneously, breaking the curse may require sacrificing one companion. Branch points: (1) whether to expel Dorian after learning his identity, (2) which artifact to choose, (3) who bears the final sacrifice. Multiple endings: curse fully broken / curse partially broken but everyone survives / curse unbroken but new peace established. Characters: 4. Emotional arc: from hope to trial, through betrayal and forgiveness, to the ultimate sacrifice choice.",
+    "goals": [
+      "Dorian's true identity as Dragon King descendant creates genuine trust crisis",
+      "Each party member's backstory contributes meaningfully to the narrative",
+      "The sacrifice dilemma creates a genuinely difficult emotional choice",
+      "Different branch paths lead to substantively different endings",
+      "The theme of forgiveness vs self-preservation is explored through character actions"
+    ]
+  },
+  {
+    "id": "slice_of_life_01",
+    "category": "slice_of_life",
+    "complexity": "S",
+    "brief": "In a quiet seaside town, retired fisherman Old Chen fishes at the dock daily and happens to meet young illustrator Xiao Feng, who returned from Tokyo to recover from illness. Despite their vast age gap, they bond over their love of the sea and form an unlikely friendship. Xiao Feng rediscovers her passion for painting with Old Chen's help. Core conflict: Xiao Feng's condition worsens, should she return to Tokyo for treatment or stay to complete her most important painting? Characters: 2. Emotional arc: warm, healing, with a tinge of bittersweet hope.",
+    "goals": [
+      "The intergenerational friendship develops naturally and authentically",
+      "Xiao Feng's artistic passion is reignited through the friendship",
+      "The dilemma between medical treatment and artistic completion creates emotional tension",
+      "The seaside setting contributes meaningfully to the story's atmosphere"
+    ]
+  },
+  {
+    "id": "scifi_01",
+    "category": "scifi",
+    "complexity": "M",
+    "brief": "Neo-Tokyo 2087, where memories can be traded. Underground memory broker Zero accidentally obtains a chip marked 'top secret' containing a fatal vulnerability in the city management AI 'Skynet'. Pursuing him: corporate security chief Rex, underground resistance leader Nyx, and a mysterious woman Iris claiming to be the chip's original owner. Zero must decide within 24 hours who to give the chip to. Core conflict: each party claims they can 'save the world' with the vulnerability, but with different motives. Branch points: whether Zero trusts Iris's identity; who Zero chooses to ally with. Characters: 4. Emotional arc: from panicked flight to calm judgment, ultimately a choice of faith.",
+    "goals": [
+      "The memory-trading world is established as a believable sci-fi setting",
+      "Zero faces a genuine trust dilemma with each faction",
+      "Iris's mysterious identity creates narrative tension",
+      "The 24-hour deadline creates urgency in the narrative",
+      "Branch choices lead to meaningfully different alliance outcomes"
+    ]
+  }
+]

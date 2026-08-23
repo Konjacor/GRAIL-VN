@@ -1,0 +1,19 @@
+# GRAIL-VN runtime dependencies (Python 3.10+)
+# Install: pip install -r requirements.txt
+
+# Core
+neo4j>=5.21.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+PyYAML>=6.0.1
+openai>=1.30.0
+json-repair>=0.25.0
+python-dotenv>=1.0.1
+
+# Analysis / plotting
+pandas>=2.3.3
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# Testing
+pytest>=8.2.0

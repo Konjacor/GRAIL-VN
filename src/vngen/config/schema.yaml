@@ -1,0 +1,407 @@
+# ===========================================================================
+# VNGen 图谱 Schema 配置
+#
+# 定义允许的节点类型、边类型、属性和约束。
+# SchemaRegistry 会根据此文件动态生成 Pydantic 校验模型。
+#
+# 扩展方式：
+#   - 新增节点类型：在 nodes 下添加新条目
+#   - 新增关系类型：在 relations 下添加新条目
+#   - 新增属性：在对应节点/关系的 properties 下添加
+#   - 无需修改 Python 代码
+# ===========================================================================
+
+nodes:
+  # 全局故事节点 —— 整部作品的元数据与世界观设定
+  Global:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+      theme:
+        type: str
+        required: true
+      goal:
+        type: str
+        required: true
+      # ---- 以下为世界观扩展字段 ----
+      worldview:
+        type: str
+        required: false
+        default: ""
+      core_rules:
+        type: str
+        required: false
+        default: ""
+      tone:
+        type: str
+        required: false
+        default: ""
+
+  # 章节节点
+  Chapter:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+      summary:
+        type: str
+        required: true
+
+  # 场景节点 —— 一个连续的叙事段落
+  Scene:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+      background:
+        type: str
+        required: false
+        default: ""
+      bgm:
+        type: str
+        required: false
+        default: ""
+      event_summary:
+        type: str
+        required: false
+        default: ""   # Director 规划阶段的意图描述（"这场戏要发生什么"），写入后不再修改
+      scene_summary:
+        type: str
+        required: false
+        default: ""   # Compressor(Scene) 从实际 beats 提炼的事实摘要（"这场戏实际发生了什么"）
+      branch_status:
+        type: str
+        required: false
+        default: "active"   # "active" = 当前可达路径 / "latent" = 当前不可达（条件分支评估为 false）
+      is_ending:
+        type: bool
+        required: false
+        default: false      # 是否为结局场景（故事在此终结）
+      ending_type:
+        type: str
+        required: false
+        default: ""         # 结局类型，如 "happy" / "bad" / "neutral" / 自由填写
+
+  # 台词/动作节点 —— 最小叙事单元
+  Beat:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+      speaker:
+        type: str
+        required: false
+        default: ""
+      text:
+        type: str
+        required: false
+        default: ""
+      action:
+        type: str
+        required: false
+        default: ""
+      expression:
+        type: str
+        required: false
+        default: ""
+      order:
+        type: int
+        required: false
+        default: 0
+      beat_role:
+        type: str
+        required: false
+        default: "content"   # content / scene_start / scene_end / chapter_start / chapter_end
+
+  # 角色节点 —— 包含详细人设卡信息
+  Character:
+    primary_key: name
+    properties:
+      name:
+        type: str
+        required: true
+      role:
+        type: str
+        required: false
+        default: "side"
+      persona:
+        type: str
+        required: false
+        default: ""
+      backstory:
+        type: str
+        required: false
+        default: ""
+      strengths:
+        type: str
+        required: false
+        default: ""
+      flaws:
+        type: str
+        required: false
+        default: ""
+      appearance_prompt:
+        type: str
+        required: false
+        default: ""
+      voice_prompt:
+        type: str
+        required: false
+        default: ""
+      appearance_anchor:
+        type: str
+        required: false
+        default: ""   # 视觉锚点 prompt（英文，SD/DALL-E 友好，Casting 阶段生成）
+      appearance_anchor_image_url:
+        type: str
+        required: false
+        default: ""   # 锚点参考图 URL（Casting 后由 IMAGE_API_PROVIDER 生成/占位）
+      voice_anchor:
+        type: str
+        required: false
+        default: ""   # 声线锚点描述（TTS/音频友好，Casting 阶段生成）
+      distinctive_behavior:
+        type: str
+        required: false
+        default: ""
+      affection_score:
+        type: int
+        required: false
+        default: 0
+      inventory:
+        type: "list[str]"
+        required: false
+        default: []
+
+  # 物品节点
+  Item:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+
+  # 地点节点
+  Location:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+
+  # 通用实体节点（可扩展）
+  Entity:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true
+
+  # 叙事状态快照节点 —— 记录角色在某个场景结束后的叙事层状态
+  NarrativeState:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true            # "ns_{character_name}_{scene_id}"
+      character_name:
+        type: str
+        required: true
+      scene_id:
+        type: str
+        required: true            # 产生此快照的场景 ID（"__init__" 表示初始前驱节点）
+      emotional_state:
+        type: str
+        required: false
+        default: "平静"           # 平静 | 动摇 | 崩溃 | 欢欣 | 愤怒 | 恐惧 等
+      relationship_stage:
+        type: str
+        required: false
+        default: "陌生人"         # 陌生人 | 普通朋友 | 亲密 | 恋人 | 敌对 等
+      active_flags:
+        type: "list[str]"
+        required: false
+        default: []               # 任意剧情标记，如 ["知道了秘密A", "持有钥匙"]
+      affection_score_snapshot:
+        type: int
+        required: false
+        default: 0                # 快照时刻的好感度（与 Character.affection_score 同步）
+
+  # 资产包节点 —— 存储 Artist/Musician 为某个 Scene 生成的所有资产 prompt
+  AssetBundle:
+    primary_key: id
+    properties:
+      id:
+        type: str
+        required: true            # "asset_{scene_id}"
+      scene_id:
+        type: str
+        required: true
+      background_prompt:
+        type: str
+        required: false
+        default: ""
+      # 角色立绘 prompt 映射（JSON 字符串，保留角色名键）
+      # 格式：{"角色名": "完整独立立绘 prompt"}
+      character_sprite_prompts_json:
+        type: str
+        required: false
+        default: "{}"   # Artist 生成的 character_sprite_prompts 序列化结果
+      expression_prompts:
+        type: "list[str]"
+        required: false
+        default: []
+      prop_prompts:
+        type: "list[str]"
+        required: false
+        default: []
+      bgm_prompt:
+        type: str
+        required: false
+        default: ""
+      voice_prompt_map_json:
+        type: str
+        required: false
+        default: "{}"   # Musician 生成的 voice_prompt_map 序列化结果（角色名→完整声线描述）
+      sfx_prompts:
+        type: "list[str]"
+        required: false
+        default: []
+      # 角色差分 prompt 完整映射（JSON 字符串，保留角色名键）
+      # 格式：{"角色名": "差分 prompt 文本"}
+      character_anchor_refs_json:
+        type: str
+        required: false
+        default: "{}"   # Artist 生成的 character_anchor_refs 序列化结果
+      character_voice_refs_json:
+        type: str
+        required: false
+        default: "{}"   # Musician 生成的 character_voice_refs 序列化结果
+      # 差分 prompt values 列表（快速访问，与 _json 字段冗余，方便无需反序列化的查询）
+      image_diff_prompts:
+        type: "list[str]"
+        required: false
+        default: []     # character_anchor_refs 的 values 列表（图片差分 prompt）
+      audio_diff_prompts:
+        type: "list[str]"
+        required: false
+        default: []     # character_voice_refs 的 values 列表（音频差分 prompt）
+
+
+# ---------------------------------------------------------------------------
+# 关系定义
+# ---------------------------------------------------------------------------
+
+relations:
+  # 层级包含关系 (Hierarchy)
+  HAS_CHAPTER:
+    from: Global
+    to: Chapter
+    properties: {}
+
+  NEXT_CHAPTER:
+    from: Chapter
+    to: Chapter
+    properties: {}
+
+  HAS_SCENE:
+    from: Chapter
+    to: Scene
+    properties: {}
+
+  HAS_BEAT:
+    from: Scene
+    to: Beat
+    properties: {}
+
+  # 全局角色关联 (Global → Character)
+  HAS_CHARACTER:
+    from: Global
+    to: Character
+    properties: {}
+
+  # 角色出场关联 (Character → Scene)
+  APPEARS_IN:
+    from: Character
+    to: Scene
+    properties: {}
+
+  # 逻辑与流转关系 (Logic & Flow)
+  NEXT:
+    from: Scene
+    to: Scene
+    properties: {}
+
+  # Beat 级顺序关系（内容 beat 之间 + 旁白 beat 跨边界衔接）
+  NEXT_BEAT:
+    from: Beat
+    to: Beat
+    properties: {}
+
+  BRANCH:
+    from: Scene
+    to: Scene
+    properties:
+      condition:
+        type: str
+        required: false
+        default: ""
+      condition_field:
+        type: str
+        required: false
+        default: ""       # ConditionPredicate.field（affection_score/relationship_stage 等）
+      condition_op:
+        type: str
+        required: false
+        default: ""       # ConditionPredicate.op（>= / <= / == / != / contains / not_contains）
+      condition_value:
+        type: str
+        required: false
+        default: ""       # ConditionPredicate.value（统一存为 str）
+      condition_character:
+        type: str
+        required: false
+        default: ""       # ConditionPredicate.character（空字符串=主角）
+
+  UPDATES_STATE:
+    from: Beat
+    to: Character
+    properties:
+      key:
+        type: str
+        required: true
+      op:
+        type: str        # "set" | "add" | "append" | "remove"
+        required: true
+      value:
+        type: str        # 统一字符串存储，apply_state_update() 解析执行
+        required: true
+
+  # 叙事状态机关系 (Narrative State Machine)
+  HAS_CURRENT_STATE:
+    from: Character
+    to: NarrativeState
+    properties: {}
+
+  TRANSITIONS_TO:
+    from: NarrativeState
+    to: NarrativeState
+    properties:
+      trigger_beat_id:
+        type: str
+        required: true
+      trigger_description:
+        type: str
+        required: false
+        default: ""
+
+  # 资产包关联 (Scene → AssetBundle)
+  HAS_ASSET_BUNDLE:
+    from: Scene
+    to: AssetBundle
+    properties: {}
